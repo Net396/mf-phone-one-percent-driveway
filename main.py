@@ -8,6 +8,7 @@ import os
 # Dropped the unread-notifications trope for the braided charger
 # and the pressure-washing video it died watching; full
 # brightness is the confession that makes it guilty.
+# Everyday humour, no jargon, comic timing at the end.
 TEXT = (
     "Tell my 6-foot braided charger I loved it \u2014 I died at "
     "1%, full brightness, watching a stranger pressure-wash a "
