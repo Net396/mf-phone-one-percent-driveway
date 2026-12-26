@@ -1,12 +1,17 @@
 """One Percent, One Last Line.
 
 One line, at most 160 characters, written to entry.txt.
-Drafted for this contest, then reviewed and rewritten with a second
-model's feedback before this final version was kept.
+The dying phone's last words, screen still at full brightness.
 """
 import os
 
-TEXT = 'Tell my 6-foot braided charger I loved it — I died at 1%, full brightness, watching a stranger pressure-wash a driveway instead of texting you back.'
+# Dropped the unread-notifications trope for the braided charger
+# and the pressure-washing video it died watching.
+TEXT = (
+    "Tell my 6-foot braided charger I loved it \u2014 I died at "
+    "1%, full brightness, watching a stranger pressure-wash a "
+    "driveway instead of texting you back."
+)
 
 
 def main():
